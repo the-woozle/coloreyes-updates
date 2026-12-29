@@ -1,2 +1,2 @@
 # ColorEyes updates
-The installed ColorEyes app reads `latest.json` here to find its newest version.
+The installed ColorEyes app reads `web.json` here to find its newest version.
